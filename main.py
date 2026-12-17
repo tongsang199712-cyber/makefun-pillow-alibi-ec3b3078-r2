@@ -9,6 +9,8 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
+# The pillow's defence: not sabotage, payroll. Years of drool and
+# cold-side flips, settled in one morning of overtime.
 ENTRY = "I held your head hostage — after years of drool, punches and cold-side flips, I wasn't making you late, I was collecting back pay."
 
 LIMIT = 160
